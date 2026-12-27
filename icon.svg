@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="CCL">
+  <defs>
+    <linearGradient id="ccl-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B79CFF"/>
+      <stop offset="0.52" stop-color="#7FE3C6"/>
+      <stop offset="1" stop-color="#FFB7A6"/>
+    </linearGradient>
+    <radialGradient id="ccl-hl" cx="0.28" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="6" y="6" width="244" height="244" rx="68" fill="url(#ccl-g)"/>
+  <rect x="6" y="6" width="244" height="244" rx="68" fill="url(#ccl-hl)"/>
+  <path d="M148.8 85.6 A55 55 0 1 0 148.8 170.4" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+  <path d="M158 128 h14 l9 -30 l15 60 l12 -44 l8 14 h20" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
